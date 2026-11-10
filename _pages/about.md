@@ -38,7 +38,7 @@ redirect_from:
 
 <ul class="keys">
   <li>🎓 <strong>M.S. in IT Engineering</strong>, Sookmyung Women's University (Aug 2026) · GPA 4.15 / 4.3 · <strong>Nominated for Outstanding Thesis Award</strong></li>
-  <li>🔬 <strong>Graduate Researcher</strong>, Intelligent Vision Processing Lab (<a href="http://ivpl.sm.ac.kr/">IVPL</a>) · Advisor: Prof. Byung-Gyu Kim</li>
+  <li>🔬 <strong>Graduate Researcher</strong>, Intelligent Vision Processing Lab (<a href="http://ivpl.sm.ac.kr/">IVPL</a>), Sep 2024 – Aug 2026 · Advisor: Prof. Byung-Gyu Kim</li>
   <li>🎯 <strong>Seeking Ph.D. positions</strong> starting 2027 — efficient generative models · multimodal affective AI</li>
 </ul>
 
