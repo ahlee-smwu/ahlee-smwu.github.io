@@ -10,9 +10,9 @@
   title: "RAPID: Robust Adaptive Prior Integration for Diffusion"
   selected: true
   authors: "A. H. Lee, B. G. Kim*"
-  venue: "International conference"
+  venue: "<em>IJCAI 2027</em>"
   status: "In preparation"
-  note: "Patent application · final stage"
+  note: "Patent application filed"
   links:
     - label: "Project page"
       url: /portfolio/1-rapid/
@@ -24,9 +24,8 @@
   title: "CAUSE: Sequential Empathetic Listener Reaction Generation from Response Speech"
   selected: true
   authors: "A. H. Lee, Y. J. Cho, B. G. Kim*"
-  venue: "<em>AAAI 2027</em>"
-  date: "2026"
-  status: "Under review"
+  venue: "<em>IJCAI 2027</em>"
+  status: "Submitted"
   links:
     - label: "Project page"
       url: /portfolio/2-cause/

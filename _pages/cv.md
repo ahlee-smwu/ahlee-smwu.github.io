@@ -23,7 +23,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
   <ul>
     <li><strong>Nominated for Outstanding Thesis Award</strong></li>
     <li>GPA 4.15 / 4.3</li>
-    <li>Thesis: <em>RAPID</em> — few-step diffusion via adaptive prior (patent application in final stage · international conference paper in preparation)</li>
+    <li>Thesis: <em>RAPID</em> — few-step diffusion via adaptive prior (patent application filed · paper in preparation for <em>IJCAI 2027</em>)</li>
     <li>Coursework (all A+): Deep Generative Models · Optimization Methods · AI and Metaverse</li>
   </ul>
 </div>
@@ -65,7 +65,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
 ## Publications
 
 <ul class="stats">
-  <li class="stat"><span class="stat__num">2</span><span class="stat__label">international papers<br>AAAI 2027 · in prep.</span></li>
+  <li class="stat"><span class="stat__num">2</span><span class="stat__label">papers for IJCAI 2027<br>submitted · in prep.</span></li>
   <li class="stat"><span class="stat__num">5</span><span class="stat__label">first-author<br>conference papers</span></li>
   <li class="stat"><span class="stat__num">4</span><span class="stat__label">second-author<br>papers</span></li>
   <li class="stat"><span class="stat__num">5</span><span class="stat__label">Best Paper<br>Awards</span></li>
