@@ -10,7 +10,8 @@ teaser_alt: "Sampling trajectories from t = 0 to t = 1: naive diffusion needs 25
 teaser_caption: "Naïve diffusion: 250 steps, 0.63 img/s. RAPID: 40 steps, 3.99 img/s — same target, 84% fewer steps."
 summary: "Data-aware GMM prior + step-adaptive noise → 84% fewer sampling steps, 6.3× faster. No extra networks, no distillation."
 badges:
-  - { text: "Under review · Pattern Recognition", kind: review }
+  - { text: "Patent application filed", kind: accent }
+  - { text: "In preparation · IJCAI 2027", kind: review }
   - { text: "2× Best Paper Award", kind: award }
   - { text: "Outstanding Thesis nominee", kind: first }
 featured: true
@@ -106,7 +107,8 @@ collection: portfolio
 ## Achievements
 
 <ul class="keys">
-  <li><span class="badge badge--review">Under review</span> Thesis work submitted to <em>Pattern Recognition</em>.</li>
+  <li><span class="badge badge--accent">Patent</span> Patent application filed.</li>
+  <li><span class="badge badge--review">In preparation</span> Full paper in preparation for submission to <em>IJCAI 2027</em>.</li>
   <li><span class="badge badge--award">Best Paper Award</span> <em>Adaptive Prior Diffusion: Dataset-Aware GMM Prior for High-Fidelity Image Generation</em> — KMMS Spring 2026 (first author).</li>
   <li><span class="badge badge--award">Best Paper Award</span> <em>An Optimized Diffusion Model Based on Adaptive Prior Distribution</em> — KMMS Autumn 2025 (first author).</li>
   <li><span class="badge badge--first">Thesis</span> Nominated for the Outstanding Thesis Award, Sookmyung Women's University.</li>

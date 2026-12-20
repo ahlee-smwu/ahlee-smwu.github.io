@@ -10,7 +10,7 @@ teaser_alt: "Speaker frames next to generated listener reactions for happy, disg
 teaser_caption: "Listener reactions follow the speaker's emotion — happy → happy, disgust → angry, sad → surprised. Without CAUSE the listener stays neutral."
 summary: "Speaker audio + video + text fused by cross-attention → listener reactions that track the speaker's emotion."
 badges:
-  - { text: "Under review · AAAI 2027", kind: review }
+  - { text: "Submitted · IJCAI 2027", kind: review }
   - { text: "First author", kind: first }
 featured: true
 teaser_wide: true
@@ -77,7 +77,7 @@ collection: portfolio
 ## Achievements
 
 <ul class="keys">
-  <li><span class="badge badge--review">Under review</span> Submitted to <em>AAAI 2027</em> (first author).</li>
+  <li><span class="badge badge--review">Submitted</span> Submitted to <em>IJCAI 2027</em> (first author).</li>
   <li><span class="badge">Related project</span> NRF — <em>Probabilistic Empathy Response Generation via Multimodal Fusion</em> (2026.03 – 2026.05, participant).</li>
   <li><span class="badge">Builds on</span> <a href="/portfolio/3-team-research-ii/">Multi-Signal-Based User Emotion Recognition and Cognitive Empathy Modeling</a> (KMMS Autumn 2024).</li>
 </ul>

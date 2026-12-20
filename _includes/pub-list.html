@@ -14,6 +14,7 @@
       {% if p.role == "first" %}<span class="badge badge--first">First author</span>{% endif %}
       {% if p.award %}<span class="badge badge--award"><i class="fas fa-trophy" aria-hidden="true"></i> {{ p.award }}</span>{% endif %}
       {% if p.status %}<span class="badge badge--review">{{ p.status }}</span>{% endif %}
+      {% if p.note %}<span class="badge badge--accent">{{ p.note }}</span>{% endif %}
     </div>
     <p class="pub__title">{{ p.title }}</p>
     <p class="pub__authors">{{ p.authors | replace: "A. H. Lee", "<span class='me'>A. H. Lee</span>" }}</p>

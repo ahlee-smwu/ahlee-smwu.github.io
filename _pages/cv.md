@@ -23,7 +23,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
   <ul>
     <li><strong>Nominated for Outstanding Thesis Award</strong></li>
     <li>GPA 4.15 / 4.3</li>
-    <li>Thesis: <em>RAPID</em> — few-step diffusion via adaptive prior (under review, <em>Pattern Recognition</em>)</li>
+    <li>Thesis: <em>RAPID</em> — few-step diffusion via adaptive prior (patent application filed · paper in preparation for <em>IJCAI 2027</em>)</li>
     <li>Coursework (all A+): Deep Generative Models · Optimization Methods · AI and Metaverse</li>
   </ul>
 </div>
@@ -43,7 +43,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
 <div class="entry">
   <div class="entry__head">
     <p class="entry__title">Graduate Researcher — IVPL, Sookmyung Women's University</p>
-    <span class="entry__date">Sep 2024 – Present</span>
+    <span class="entry__date">Sep 2024 – Aug 2026</span>
   </div>
   <ul>
     <li><strong>RAPID</strong> — data-adaptive GMM prior + step-adaptive noise → 84% fewer sampling steps, 6.3× faster (FID 5.40 at 40 steps on ImageNet-1K)</li>
@@ -65,7 +65,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
 ## Publications
 
 <ul class="stats">
-  <li class="stat"><span class="stat__num">2</span><span class="stat__label">under review<br><em>Pattern Recognition</em> · AAAI 2027</span></li>
+  <li class="stat"><span class="stat__num">2</span><span class="stat__label">papers for IJCAI 2027<br>submitted · in prep.</span></li>
   <li class="stat"><span class="stat__num">5</span><span class="stat__label">first-author<br>conference papers</span></li>
   <li class="stat"><span class="stat__num">4</span><span class="stat__label">second-author<br>papers</span></li>
   <li class="stat"><span class="stat__num">5</span><span class="stat__label">Best Paper<br>Awards</span></li>
@@ -130,7 +130,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
 
 <ul class="keys keys--tight">
   <li><strong>Korean</strong> — native</li>
-  <li><strong>English</strong> — OPIc IM2 (Mar 2026) · TOEFL 72 (Aug 2023)</li>
+  <li><strong>English</strong> — OPIc IM2 (Mar 2026)</li>
 </ul>
 
 ## Activities
