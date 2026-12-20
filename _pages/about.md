@@ -10,7 +10,7 @@ redirect_from:
 ---
 
 <div class="hero">
-  <img class="hero__photo" src="/images/profile.png" alt="Portrait of Ahhyeon Lee">
+  <img class="hero__photo" src="/images/profile.jpg" alt="Portrait of Ahhyeon Lee">
   <div class="hero__body">
     <p class="hero__kicker">이아현 · publishes as Ah-Hyeon Lee (A. H. Lee)</p>
     <h1 class="hero__name">Ahhyeon Lee</h1>
