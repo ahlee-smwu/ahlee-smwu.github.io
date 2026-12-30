@@ -10,7 +10,7 @@ teaser_alt: "Speaker frames next to generated listener reactions for happy, disg
 teaser_caption: "Listener reactions follow the speaker's emotion — happy → happy, disgust → angry, sad → surprised. Without CAUSE the listener stays neutral."
 summary: "Speaker audio + video + text fused by cross-attention → listener reactions that track the speaker's emotion."
 badges:
-  - { text: "Submitted · IJCAI 2027", kind: review }
+  - { text: "Abstract submitted · IJCAI 2027", kind: review }
   - { text: "First author", kind: first }
 featured: true
 teaser_wide: true
@@ -51,15 +51,15 @@ collection: portfolio
 ## Method
 
 <ul class="keys">
-  <li><strong>Speaker Bank</strong> (frozen) — encodes the speaker's video and text.</li>
-  <li><strong>Listener Bank</strong> (trained) — cross-attention over audio features → pose &amp; expression coefficients.</li>
-  <li><strong>Pose VAE + Expression VAE + MLPs</strong> → motion coefficients.</li>
-  <li><strong>Frozen face generator</strong> → the listener video, sequentially aligned with the speaker.</li>
+  <li><strong>Speaker Bank</strong> (frozen) — video and speech encoders on the speaker's face and voice.</li>
+  <li><strong>Listener Bank</strong> (trainable) — an Empathy Reasoner cross-attends the listener's response speech to the speaker's cues, separately for pose and expression; a ReactionVAE turns each into a latent.</li>
+  <li><strong>GRU + frozen MLP heads</strong> → pose and expression motion coefficients; Audio2Lip adds lip motion from the listener's speech.</li>
+  <li><strong>Frozen generator G</strong> → the listener video from a single identity image.</li>
 </ul>
 
 <figure class="fig">
-  <img src="/images/cause_method.png" alt="CAUSE architecture: Speaker Bank, Listener Bank with cross-attention, Pose VAE, Expression VAE, MLP heads and a frozen generator" loading="lazy">
-  <figcaption>CAUSE overview — the Listener Bank cross-attends speaker cues to produce pose and expression coefficients for the generator.</figcaption>
+  <img src="/images/cause_method.png" alt="CAUSE architecture: frozen Speaker Bank, trainable Listener Bank with Empathy Reasoner cross-attention and ReactionVAE, GRUs, frozen MLP heads, Audio2Lip and a frozen generator" loading="lazy">
+  <figcaption>CAUSE overview — the Empathy Reasoner cross-attends the listener's response speech to the speaker's video and speech features; frozen heads and a frozen generator render the listener.</figcaption>
 </figure>
 
 ## Results
@@ -77,8 +77,7 @@ collection: portfolio
 ## Achievements
 
 <ul class="keys">
-  <li><span class="badge badge--review">Submitted</span> Submitted to <em>IJCAI 2027</em> (first author).</li>
-  <li><span class="badge">Related project</span> NRF — <em>Probabilistic Empathy Response Generation via Multimodal Fusion</em> (2026.03 – 2026.05, participant).</li>
+  <li><span class="badge badge--review">Abstract submitted</span> Abstract submitted to <em>IJCAI 2027</em> (first author).</li>
   <li><span class="badge">Builds on</span> <a href="/portfolio/3-team-research-ii/">Multi-Signal-Based User Emotion Recognition and Cognitive Empathy Modeling</a> (KMMS Autumn 2024).</li>
 </ul>
 

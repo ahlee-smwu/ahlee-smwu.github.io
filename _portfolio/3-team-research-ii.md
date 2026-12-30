@@ -73,5 +73,5 @@ collection: portfolio
   <li><span class="badge">Published</span> KMMS Autumn 2024 (first author).</li>
   <li><span class="badge badge--pi">Principal Investigator</span> WISET — <em>Vision-based Emotion Recognition &amp; Empathy Modeling</em> (2025.04 – 2025.10).</li>
   <li><span class="badge badge--pi">Principal Investigator</span> IITP / Sookmyung SW-Centered University — <em>Visual Signal Analysis and Empathy Modeling for User Emotion Recognition</em> (2024.09 – 2024.11).</li>
-  <li><span class="badge">Continued in</span> <a href="/portfolio/2-cause/">CAUSE</a> — multimodal empathetic response generation (submitted to IJCAI 2027).</li>
+  <li><span class="badge">Continued in</span> <a href="/portfolio/2-cause/">CAUSE</a> — multimodal empathetic response generation (IJCAI 2027, abstract submitted).</li>
 </ul>

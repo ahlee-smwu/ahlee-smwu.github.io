@@ -1,19 +1,22 @@
 # News, newest first. `text` is Markdown.
 
 - date: "Now"
-  text: "**CAUSE** — submitted to *IJCAI 2027*. **RAPID** — patent application filed; paper in preparation for *IJCAI 2027*."
+  text: "**CAUSE** — abstract submitted to *IJCAI 2027*. **RAPID** — paper in preparation for an international conference."
+
+- date: "Sep 2026"
+  text: "Filed a **Korean patent application** for RAPID (No. 10-2026-0176438)."
 
 - date: "Aug 2026"
   text: "Received **M.S. in IT Engineering** (Sookmyung Women's University). Thesis **nominated for the Outstanding Thesis Award**."
 
 - date: "May 2026"
-  text: "**Best Paper Award**, KMMS Spring 2026 — *Adaptive Prior Diffusion* (first author)."
+  text: "**Excellent Paper Award**, KMMS Spring 2026 — *Adaptive Prior Diffusion* (first author)."
 
 - date: "Mar 2026"
   text: "Joined the NRF project *Probabilistic Empathy Response Generation via Multimodal Fusion*."
 
 - date: "Nov 2025"
-  text: "**Two Best Paper Awards**, KMMS Autumn 2025 — *Adaptive Prior Distribution* (first author) and *TGC* (second author)."
+  text: "**Two paper awards**, KMMS Autumn 2025 — Best Paper Award for *Adaptive Prior Distribution* (first author) and Excellent Paper Award for *TGC* (second author)."
 
 - date: "Jul 2025"
   text: "**Best Paper Award**, MITA 2025 — *RMSF-ViT* (second author)."
