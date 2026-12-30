@@ -1,7 +1,7 @@
-# Awards, newest first.
+# Paper awards, newest first. Best Paper Award = 최우수상, Excellent Paper Award = 우수상.
 # role: first | second | thesis
 
-- title: "Best Paper Award"
+- title: "Excellent Paper Award"
   event: "KMMS Spring Conference 2026"
   date: "May 2026"
   paper: "Adaptive Prior Diffusion: Dataset-Aware GMM Prior for High-Fidelity Image Generation"
@@ -15,7 +15,7 @@
   role: first
   link: /portfolio/1-rapid/
 
-- title: "Best Paper Award"
+- title: "Excellent Paper Award"
   event: "KMMS Autumn Conference 2025"
   date: "Nov 2025"
   paper: "Temporal Gradient Consistency (TGC): Temporal Stability Assessment via Gradient Consistency for Video Stability"

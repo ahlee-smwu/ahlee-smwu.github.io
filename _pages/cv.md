@@ -23,7 +23,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
   <ul>
     <li><strong>Nominated for Outstanding Thesis Award</strong></li>
     <li>GPA 4.15 / 4.3</li>
-    <li>Thesis: <em>RAPID</em> — few-step diffusion via adaptive prior (patent application filed · paper in preparation for <em>IJCAI 2027</em>)</li>
+    <li>Thesis: <em>RAPID</em> — few-step diffusion via adaptive prior (Korean patent application filed · paper in preparation for an international conference)</li>
     <li>Coursework (all A+): Deep Generative Models · Optimization Methods · AI and Metaverse</li>
   </ul>
 </div>
@@ -65,10 +65,16 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
 ## Publications
 
 <ul class="stats">
-  <li class="stat"><span class="stat__num">2</span><span class="stat__label">papers for IJCAI 2027<br>submitted · in prep.</span></li>
+  <li class="stat"><span class="stat__num">2</span><span class="stat__label">international papers<br>in preparation</span></li>
   <li class="stat"><span class="stat__num">5</span><span class="stat__label">first-author<br>conference papers</span></li>
   <li class="stat"><span class="stat__num">4</span><span class="stat__label">second-author<br>papers</span></li>
-  <li class="stat"><span class="stat__num">5</span><span class="stat__label">Best Paper<br>Awards</span></li>
+  <li class="stat"><span class="stat__num">5</span><span class="stat__label">paper awards<br>3 Best · 2 Excellent</span></li>
+</ul>
+
+<ul class="keys keys--tight">
+  <li><span class="badge badge--review">In preparation</span> <strong>RAPID</strong> — international conference paper (first author)</li>
+  <li><span class="badge badge--review">Abstract submitted</span> <strong>CAUSE</strong> — <em>IJCAI 2027</em> (first author)</li>
+  <li><span class="badge badge--accent">Patent</span> B. G. Kim, A. H. Lee, "Method for Training Diffusion Model Using Data-Adaptive Prior, and Method and Apparatus for Generating Data," KR Patent Application No. 10-2026-0176438, filed Sep 2026</li>
 </ul>
 
 <div class="btn-row btn-row--left">
@@ -82,8 +88,8 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
 ## Awards
 
 <ul class="keys">
-  <li><span class="badge badge--award">Best Paper Award ×3</span> First author — KMMS Spring 2026 · KMMS Autumn 2025 · KMMS Spring 2025</li>
-  <li><span class="badge badge--award">Best Paper Award ×2</span> Second author — MITA 2025 · KMMS Autumn 2025</li>
+  <li><span class="badge badge--award">Best Paper Award ×3</span> KMMS Autumn 2025 (first author) · KMMS Spring 2025 (first author) · MITA 2025 (second author)</li>
+  <li><span class="badge badge--award">Excellent Paper Award ×2</span> KMMS Spring 2026 (first author) · KMMS Autumn 2025 (second author)</li>
   <li><span class="badge badge--first">Nominee</span> Outstanding Thesis Award — M.S. thesis, 2026</li>
 </ul>
 
@@ -130,7 +136,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
 
 <ul class="keys keys--tight">
   <li><strong>Korean</strong> — native</li>
-  <li><strong>English</strong> — OPIc IM2 (Mar 2026)</li>
+  <li><strong>English</strong> — IELTS 6.5 (Dec 2026) · OPIc IM2 (Mar 2026)</li>
 </ul>
 
 ## Activities

@@ -3,24 +3,24 @@ layout: single
 title: "Publications"
 permalink: /publications/
 author_profile: true
-excerpt: "Publications of Ahhyeon Lee — CAUSE (submitted to IJCAI 2027), RAPID (in preparation for IJCAI 2027, patent application filed), five first-author conference papers, four second-author papers, five Best Paper Awards."
+excerpt: "Publications of Ahhyeon Lee — CAUSE (IJCAI 2027, abstract submitted), RAPID (international conference paper in preparation), five first-author conference papers, four second-author papers, one Korean patent application, and five paper awards."
 ---
 
 <div class="pub-legend">
   <span class="badge badge--first">First author</span>
-  <span class="badge badge--award"><i class="fas fa-trophy" aria-hidden="true"></i> Best Paper Award</span>
-  <span class="badge badge--review">Submitted / In preparation</span>
+  <span class="badge badge--award"><i class="fas fa-trophy" aria-hidden="true"></i> Paper award</span>
+  <span class="badge badge--review">In preparation / Abstract submitted</span>
   <span><span class="me">A. H. Lee</span> = Ahhyeon Lee &nbsp;·&nbsp; * corresponding author</span>
 </div>
 
 <ul class="stats">
-  <li class="stat"><span class="stat__num">2</span><span class="stat__label">papers for IJCAI 2027<br>submitted · in prep.</span></li>
+  <li class="stat"><span class="stat__num">2</span><span class="stat__label">international papers<br>in preparation</span></li>
   <li class="stat"><span class="stat__num">5</span><span class="stat__label">first-author<br>conference papers</span></li>
   <li class="stat"><span class="stat__num">4</span><span class="stat__label">second-author<br>papers</span></li>
-  <li class="stat"><span class="stat__num">5</span><span class="stat__label">Best Paper<br>Awards</span></li>
+  <li class="stat"><span class="stat__num">5</span><span class="stat__label">paper awards<br>3 Best · 2 Excellent</span></li>
 </ul>
 
-## Submitted / In Preparation — International
+## In Preparation — International Conferences
 
 {% include pub-list.html group="review" %}
 
@@ -36,4 +36,8 @@ excerpt: "Publications of Ahhyeon Lee — CAUSE (submitted to IJCAI 2027), RAPID
 
 {% include pub-list.html group="second-domestic" %}
 
-<p class="muted">KMMS = Korea Multimedia Society (domestic) · MITA = International Conference on Multimedia Information Technology and Applications. Submitted and in-preparation manuscripts are available upon request.</p>
+## Patent
+
+{% include pub-list.html group="patent" %}
+
+<p class="muted">KMMS = Korea Multimedia Society (domestic) · MITA = International Conference on Multimedia Information Technology and Applications. Manuscripts in preparation are available upon request.</p>

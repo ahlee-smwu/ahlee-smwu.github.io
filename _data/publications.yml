@@ -1,6 +1,6 @@
 # Publications, newest first within each group.
-# group: review | first | second-intl | second-domestic
-# role:  first | second
+# group: review | first | second-intl | second-domestic | patent
+# role:  first | second | patent
 # award: text shown in the award badge (omit if none)
 # status: text shown in the status badge (omit if published)
 # note:   extra highlighted badge, e.g. a patent (optional)
@@ -10,9 +10,9 @@
   title: "RAPID: Robust Adaptive Prior Integration for Diffusion"
   selected: true
   authors: "A. H. Lee, B. G. Kim*"
-  venue: "<em>IJCAI 2027</em>"
+  venue: "International conference"
   status: "In preparation"
-  note: "Patent application filed"
+  note: "KR patent application filed"
   links:
     - label: "Project page"
       url: /portfolio/1-rapid/
@@ -25,7 +25,7 @@
   selected: true
   authors: "A. H. Lee, Y. J. Cho, B. G. Kim*"
   venue: "<em>IJCAI 2027</em>"
-  status: "Submitted"
+  status: "Abstract submitted"
   links:
     - label: "Project page"
       url: /portfolio/2-cause/
@@ -37,7 +37,7 @@
   authors: "A. H. Lee, H. S. Lee, B. G. Kim*"
   venue: "KMMS Spring Conference"
   date: "May 2026"
-  award: "Best Paper Award"
+  award: "Excellent Paper Award"
   links:
     - label: "Project page"
       url: /portfolio/1-rapid/
@@ -95,7 +95,7 @@
   title: "Emotion Recognition Technique: A Comprehensive Review"
   authors: "Q. U. A. Aisha, A. H. Lee, B. G. Kim, J. Kang"
   venue: "<em>The Journal of Sciences and Innovation for Sustainable Peace</em>, vol. 3, no. 1, pp. 35–46"
-  date: "2025"
+  date: "Mar 2025"
 
 - group: second-domestic
   role: second
@@ -103,7 +103,7 @@
   authors: "Q. U. A. Aisha, A. H. Lee, B. G. Kim*"
   venue: "KMMS Autumn Conference"
   date: "Nov 2025"
-  award: "Best Paper Award"
+  award: "Excellent Paper Award"
 
 - group: second-domestic
   role: second
@@ -111,3 +111,14 @@
   authors: "Y. J. Cho, A. H. Lee, B. G. Kim*"
   venue: "KMMS Autumn Conference"
   date: "Nov 2025"
+
+- group: patent
+  role: patent
+  title: "Method for Training Diffusion Model Using Data-Adaptive Prior, and Method and Apparatus for Generating Data"
+  authors: "B. G. Kim, A. H. Lee"
+  venue: "KR Patent Application No. 10-2026-0176438"
+  date: "Filed Sep 2026"
+  note: "Patent application filed"
+  links:
+    - label: "Related project: RAPID"
+      url: /portfolio/1-rapid/
