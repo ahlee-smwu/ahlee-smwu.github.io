@@ -114,6 +114,11 @@ collection: portfolio
   <li><span class="badge badge--first">Thesis</span> Nominated for the Outstanding Thesis Award, Sookmyung Women's University.</li>
 </ul>
 
+<figure class="fig fig--narrow">
+  <a href="/images/rapid_patent_certificate.png" target="_blank" rel="noopener"><img src="/images/rapid_patent_certificate.png" alt="Certificate of patent application No. 10-2026-0176438, inventors Byung-Gyu Kim and Ahhyeon Lee; home addresses withheld" loading="lazy"></a>
+  <figcaption>Certificate of application — KR 10-2026-0176438, filed Sep 15, 2026 (inventors' addresses withheld; tap to enlarge).</figcaption>
+</figure>
+
 <div class="btn-row btn-row--left">
   <a class="btn-pill" href="/files/rapid_slides.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Slides (PDF)</a>
   <a class="btn-pill" href="/publications/"><i class="fas fa-book" aria-hidden="true"></i> Publications</a>

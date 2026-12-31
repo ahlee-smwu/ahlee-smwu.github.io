@@ -12,10 +12,10 @@ summary: "Vision + audio fused and aligned in dyadic interactions → listener r
 badges:
   - { text: "Published · KMMS Autumn 2024", kind: neutral }
   - { text: "First author", kind: first }
-  - { text: "2× Principal Investigator", kind: pi }
+  - { text: "PI · Student Team Leader", kind: pi }
 featured: false
 date: 2025-10-31
-excerpt: "Vision and audio integration with multimodal alignment for cognitive empathy modeling in dyadic speaker–listener interactions. First-author paper at KMMS Autumn 2024; Principal Investigator on two supporting grants."
+excerpt: "Vision and audio integration with multimodal alignment for cognitive empathy modeling in dyadic speaker–listener interactions. First-author paper at KMMS Autumn 2024; Principal Investigator (WISET) and Student Team Leader (IITP) on the two supporting grants."
 collection: portfolio
 ---
 
@@ -72,6 +72,6 @@ collection: portfolio
 <ul class="keys">
   <li><span class="badge">Published</span> KMMS Autumn 2024 (first author).</li>
   <li><span class="badge badge--pi">Principal Investigator</span> WISET — <em>Vision-based Emotion Recognition &amp; Empathy Modeling</em> (2025.04 – 2025.10).</li>
-  <li><span class="badge badge--pi">Principal Investigator</span> IITP / Sookmyung SW-Centered University — <em>Visual Signal Analysis and Empathy Modeling for User Emotion Recognition</em> (2024.09 – 2024.11).</li>
+  <li><span class="badge badge--pi">Student Team Leader</span> IITP / Sookmyung SW-Centered University — <em>Visual Signal Analysis and Empathy Modeling for User Emotion Recognition</em> (2024.09 – 2024.11).</li>
   <li><span class="badge">Continued in</span> <a href="/portfolio/2-cause/">CAUSE</a> — multimodal empathetic response generation (IJCAI 2027, abstract submitted).</li>
 </ul>

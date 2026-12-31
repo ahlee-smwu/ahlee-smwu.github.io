@@ -3,13 +3,13 @@ layout: single
 title: "Awards & Grants"
 permalink: /awards/
 author_profile: true
-excerpt: "Awards and funded research projects of Ahhyeon Lee — five paper awards (three Best Paper, two Excellent Paper), an Outstanding Thesis Award nomination, and six funded projects including two as Principal Investigator."
+excerpt: "Awards and funded research projects of Ahhyeon Lee — five paper awards (three Best Paper, two Excellent Paper), an Outstanding Thesis Award nomination, and six funded projects — one as Principal Investigator and one as Student Team Leader."
 ---
 
 <ul class="stats">
   <li class="stat"><span class="stat__num">5</span><span class="stat__label">paper awards<br>3 Best · 2 Excellent</span></li>
   <li class="stat"><span class="stat__num">3</span><span class="stat__label">as first<br>author</span></li>
-  <li class="stat"><span class="stat__num">2</span><span class="stat__label">grants as<br>Principal Investigator</span></li>
+  <li class="stat"><span class="stat__num">2</span><span class="stat__label">grants led<br>(PI · Student Team Leader)</span></li>
   <li class="stat"><span class="stat__num">6</span><span class="stat__label">funded research<br>projects</span></li>
 </ul>
 
@@ -37,6 +37,6 @@ excerpt: "Awards and funded research projects of Ahhyeon Lee — five paper awar
 
 ## Funded Research Projects
 
-<p class="muted">Principal Investigator projects first, then participating projects.</p>
+<p class="muted">Led projects first (Principal Investigator, Student Team Leader), then participating projects.</p>
 
 {% include grant-list.html %}
