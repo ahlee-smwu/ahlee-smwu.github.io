@@ -73,7 +73,7 @@ excerpt: "CV of Ahhyeon Lee — M.S. in IT Engineering (Sookmyung Women's Univer
 
 <ul class="keys keys--tight">
   <li><span class="badge badge--review">In preparation</span> <strong>RAPID</strong> — international conference paper (first author)</li>
-  <li><span class="badge badge--review">Abstract submitted</span> <strong>CAUSE</strong> — <em>IJCAI 2027</em> (first author)</li>
+  <li><span class="badge badge--review">Abstract submitted</span> <strong>CAUSE</strong> — in preparation for <em>IJCAI 2027</em>, abstract submitted (first author)</li>
   <li><span class="badge badge--accent">Patent</span> B. G. Kim, A. H. Lee, "Method for Training Diffusion Model Using Data-Adaptive Prior, and Method and Apparatus for Generating Data," KR Patent Application No. 10-2026-0176438, filed Sep 2026</li>
 </ul>
 

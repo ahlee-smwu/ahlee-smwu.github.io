@@ -39,5 +39,9 @@ excerpt: "Publications of Ahhyeon Lee — CAUSE (IJCAI 2027, abstract submitted)
 ## Patent
 
 {% include pub-list.html group="patent" %}
+<figure class="fig fig--narrow">
+  <a href="/images/rapid_patent_certificate.png" target="_blank" rel="noopener"><img src="/images/rapid_patent_certificate.png" alt="Certificate of patent application No. 10-2026-0176438, inventors Byung-Gyu Kim and Ahhyeon Lee; home addresses withheld" loading="lazy"></a>
+  <figcaption>Certificate of application — KR 10-2026-0176438, filed Sep 15, 2026 (inventors' addresses withheld; tap to enlarge).</figcaption>
+</figure>
 
 <p class="muted">KMMS = Korea Multimedia Society (domestic) · MITA = International Conference on Multimedia Information Technology and Applications. Manuscripts in preparation are available upon request.</p>

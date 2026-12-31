@@ -46,7 +46,7 @@ redirect_from:
   <li class="stat"><span class="stat__num">84%</span><span class="stat__label">fewer sampling steps<br>(RAPID)</span></li>
   <li class="stat"><span class="stat__num">6.3×</span><span class="stat__label">faster generation<br>(RAPID)</span></li>
   <li class="stat"><span class="stat__num">5</span><span class="stat__label">paper awards<br>(3 Best · 2 Excellent)</span></li>
-  <li class="stat"><span class="stat__num">2</span><span class="stat__label">grants as<br>Principal Investigator</span></li>
+  <li class="stat"><span class="stat__num">2</span><span class="stat__label">grants led<br>(PI · Student Team Leader)</span></li>
 </ul>
 
 ## Research Interests

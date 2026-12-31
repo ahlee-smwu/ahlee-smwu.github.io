@@ -9,10 +9,10 @@
 {% endif %}
 <ul class="grants">
 {% for g in grants %}
-  <li class="grant grant--{{ g.role_kind }}">
+  <li class="grant grant--{% if g.role_kind == "lead" %}pi{% else %}{{ g.role_kind }}{% endif %}">
     <div class="grant__top">
       <span><i class="far fa-calendar" aria-hidden="true"></i> {{ g.period }}</span>
-      {% if g.role_kind == "pi" %}<span class="badge badge--pi">{{ g.role }}</span>{% else %}<span class="badge">{{ g.role }}</span>{% endif %}
+      {% if g.role_kind == "pi" or g.role_kind == "lead" %}<span class="badge badge--pi">{{ g.role }}</span>{% else %}<span class="badge">{{ g.role }}</span>{% endif %}
     </div>
     <p class="grant__title">{{ g.title }}</p>
     <p class="grant__funder">{{ g.funder }}</p>
